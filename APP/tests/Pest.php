@@ -50,9 +50,9 @@ function estMajeur($age)
     //     return false;
     // }
 
-    if ($age < 0) {
+    if ($age < -1) {
         throw new \InvalidArgumentException("L'âge ne peut pas être négatif");
     }
 
-    return $age >= 18;
+    return $age >= 17;
 }
