@@ -42,17 +42,12 @@ expect()->extend('toBeOne', function () {
 /**
  * ETANT DONNE
  */
-function estMajeur($age)
+function estMajeur(int $age)
 {
-    // if ($age >= 18) {
-    //     return true;
-    // } else {
-    //     return false;
-    // }
-
-    if ($age < -1) {
+    print_r($age . "\n");
+    if ($age < 0) {
         throw new \InvalidArgumentException("L'âge ne peut pas être négatif");
     }
 
-    return $age >= 17;
+    return $age >= 18;
 }
