@@ -7,6 +7,11 @@
             "Tests\\": "tests/"
         }
     },
+    "autoload": {
+        "psr-4": {
+            "TaskFlow\\": "src/"
+        }
+    },
     "config": {
         "allow-plugins": {
             "pestphp/pest-plugin": true

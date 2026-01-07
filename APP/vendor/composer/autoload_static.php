@@ -36,6 +36,7 @@ class ComposerStaticInitcadd5573984e3854ca0455d897e92dfa
         array (
             'Tests\\' => 6,
             'Termwind\\' => 9,
+            'TaskFlow\\' => 9,
         ),
         'S' =>
         array (
@@ -105,6 +106,10 @@ class ComposerStaticInitcadd5573984e3854ca0455d897e92dfa
         'Termwind\\' =>
         array (
             0 => __DIR__ . '/..' . '/nunomaduro/termwind/src',
+        ),
+        'TaskFlow\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/src',
         ),
         'Symfony\\Polyfill\\Mbstring\\' =>
         array (
